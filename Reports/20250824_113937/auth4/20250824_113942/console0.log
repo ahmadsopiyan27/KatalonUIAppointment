@@ -1,0 +1,134 @@
+2025-08-24 11:40:36.378 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/auth4
+2025-08-24 11:40:36.500 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = ahmad sopiyan
+2025-08-24 11:40:36.500 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = CreateAppointment_Katalon
+2025-08-24 11:40:36.502 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO - DESKTOP-7GPMESB
+2025-08-24 11:40:36.502 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-08-24 11:40:36.504 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.4
+2025-08-24 11:40:36.504 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.1.0
+2025-08-24 11:40:37.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:40:37.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page -1
+2025-08-24 11:40:37.441 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:40:37.706 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:40:37.784 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:40:39 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:40:39.982 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e5886a8938a37895e4e1ecba67ad34b2
+2025-08-24 11:40:39.983 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:40:39.984 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:40:39.985 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:40:39.993 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:40:40.399 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:40:40.489 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), "standard_user")
+2025-08-24 11:40:42.536 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), "secret_sauce")
+2025-08-24 11:40:42.863 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:40:43.283 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:40:43.698 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:40:43.981 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page -1
+2025-08-24 11:40:44.057 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:40:44.057 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page_ddt
+2025-08-24 11:40:44.075 INFO  c.k.katalon.core.main.TestCaseExecutor   - username = standard_user
+2025-08-24 11:40:44.075 INFO  c.k.katalon.core.main.TestCaseExecutor   - password = secret_sauce
+2025-08-24 11:40:44.158 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:40:44.170 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:40:44.170 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:40:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:40:45.391 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ad8f429e2a89de92e01164cbbb9913f5
+2025-08-24 11:40:45.391 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:40:45.391 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:40:45.391 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:40:45.391 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:40:45.815 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:40:45.897 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), username)
+2025-08-24 11:40:47.545 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), password)
+2025-08-24 11:40:47.909 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:40:48.391 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:40:48.767 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:40:49.047 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page_ddt
+2025-08-24 11:40:49.063 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:40:49.063 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page_ddt
+2025-08-24 11:40:49.068 INFO  c.k.katalon.core.main.TestCaseExecutor   - username = problem_user
+2025-08-24 11:40:49.068 INFO  c.k.katalon.core.main.TestCaseExecutor   - password = secret_sauce
+2025-08-24 11:40:49.075 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:40:49.077 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:40:49.079 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:40:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:40:50.199 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4812253edf0a3d689c44fd1714bbf85e
+2025-08-24 11:40:50.201 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:40:50.201 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:40:50.201 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:40:50.204 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:40:50.817 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:40:50.896 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), username)
+2025-08-24 11:40:52.661 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), password)
+2025-08-24 11:40:53.054 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:40:53.440 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:40:53.854 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:40:54.093 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page_ddt
+2025-08-24 11:40:54.111 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:40:54.111 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page_ddt
+2025-08-24 11:40:54.117 INFO  c.k.katalon.core.main.TestCaseExecutor   - username = performance_glitch_user
+2025-08-24 11:40:54.117 INFO  c.k.katalon.core.main.TestCaseExecutor   - password = secret_sauce
+2025-08-24 11:40:54.117 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:40:54.125 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:40:54.127 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:40:55 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:40:55.315 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2651a1bb8adf20df99c332003f004b5f
+2025-08-24 11:40:55.315 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:40:55.316 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:40:55.316 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:40:55.316 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:40:55.701 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:40:55.799 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), username)
+2025-08-24 11:40:57.530 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), password)
+2025-08-24 11:40:57.904 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:41:03.278 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:41:03.675 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:41:03.920 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page_ddt
+2025-08-24 11:41:03.934 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:41:03.934 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page_ddt
+2025-08-24 11:41:03.944 INFO  c.k.katalon.core.main.TestCaseExecutor   - username = error_user
+2025-08-24 11:41:03.944 INFO  c.k.katalon.core.main.TestCaseExecutor   - password = secret_sauce
+2025-08-24 11:41:03.946 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:41:03.948 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:41:03.952 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:41:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:41:05.118 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6d0c0ad85c5f47978d448fa33d3748fc
+2025-08-24 11:41:05.118 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:41:05.119 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:41:05.119 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:41:05.120 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:41:05.516 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:41:05.596 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), username)
+2025-08-24 11:41:07.295 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), password)
+2025-08-24 11:41:07.627 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:41:08.047 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:41:08.415 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:41:08.669 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page_ddt
+2025-08-24 11:41:08.691 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-24 11:41:08.691 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page_ddt
+2025-08-24 11:41:08.709 INFO  c.k.katalon.core.main.TestCaseExecutor   - username = visual_user
+2025-08-24 11:41:08.711 INFO  c.k.katalon.core.main.TestCaseExecutor   - password = secret_sauce
+2025-08-24 11:41:08.713 DEBUG testcase.Login_page -1                   - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-24 11:41:08.715 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-24 11:41:08.718 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 24, 2025 11:41:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-24 11:41:09.859 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a3c1c6921c4a40fc19bbfd70103a1126
+2025-08-24 11:41:09.861 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 139.0.3405.111
+2025-08-24 11:41:09.863 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-24 11:41:09.864 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-24 11:41:09.865 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-24 11:41:10.281 DEBUG testcase.Login_page -1                   - 2: maximizeWindow()
+2025-08-24 11:41:10.361 DEBUG testcase.Login_page -1                   - 3: sendKeys(findTestObject("saucelabs/username"), username)
+2025-08-24 11:41:12.073 DEBUG testcase.Login_page -1                   - 4: sendKeys(findTestObject("saucelabs/input_password"), password)
+2025-08-24 11:41:12.454 DEBUG testcase.Login_page -1                   - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-24 11:41:12.839 DEBUG testcase.Login_page -1                   - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-24 11:41:13.328 DEBUG testcase.Login_page -1                   - 7: closeBrowser()
+2025-08-24 11:41:13.569 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page_ddt
+2025-08-24 11:41:13.599 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-24 11:41:13.599 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/auth4
+2025-08-24 11:41:13.599 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

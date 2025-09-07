@@ -1,0 +1,56 @@
+2025-08-27 14:05:06.411 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/auth6
+2025-08-27 14:05:06.574 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = ahmad sopiyan
+2025-08-27 14:05:06.577 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = CreateAppointment_Katalon
+2025-08-27 14:05:06.578 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO - DESKTOP-7GPMESB
+2025-08-27 14:05:06.579 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-08-27 14:05:06.580 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.4
+2025-08-27 14:05:06.582 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.1.0
+2025-08-27 14:05:07.381 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-27 14:05:07.381 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/CURA1
+2025-08-27 14:05:07.486 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) variable = 
+2025-08-27 14:05:08.084 DEBUG testcase.CURA1                           - 1: openBrowser("https://katalon-demo-cura.herokuapp.com/")
+2025-08-27 14:05:08.512 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Firefox' driver
+2025-08-27 14:05:08.773 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2025-08-27 14:05:15.132 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 519b7d9d-c5f3-4f67-b38e-1f7ad49e5333
+2025-08-27 14:05:15.134 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Firefox 142.0
+2025-08-27 14:05:15.135 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-27 14:05:15.137 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-27 14:05:15.153 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-27 14:05:19.871 DEBUG testcase.CURA1                           - 2: maximizeWindow()
+2025-08-27 14:05:19.958 DEBUG testcase.CURA1                           - 3: click(findTestObject("Page_Home/btn_MakeAppointment"))
+2025-08-27 14:05:21.378 DEBUG testcase.CURA1                           - 4: setText(findTestObject("Page_Login/input_Username"), "John Doe")
+2025-08-27 14:05:22.227 DEBUG testcase.CURA1                           - 5: setText(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword")
+2025-08-27 14:05:22.916 DEBUG testcase.CURA1                           - 6: click(findTestObject("Page_Login/btn_Login"))
+2025-08-27 14:05:24.119 DEBUG testcase.CURA1                           - 7: click(findTestObject("Page_Appointment/select_Facility"))
+2025-08-27 14:05:34.365 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-08-27 14:05:34.497 DEBUG testcase.CURA1                           - 8: click(findTestObject("Page_Appointment/checkbox_Readmission"))
+2025-08-27 14:05:34.909 DEBUG testcase.CURA1                           - 9: click(findTestObject("Page_Appointment/radio_Medicaid"))
+2025-08-27 14:05:35.306 DEBUG testcase.CURA1                           - 10: setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025")
+2025-08-27 14:05:36.197 DEBUG testcase.CURA1                           - 11: setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123")
+2025-08-27 14:05:36.970 DEBUG testcase.CURA1                           - 12: click(findTestObject("Page_Appointment/btn_BookAppointment"))
+2025-08-27 14:05:37.800 DEBUG testcase.CURA1                           - 13: verifyTextPresent("Appointment Confirmation", false)
+2025-08-27 14:05:38.309 DEBUG testcase.CURA1                           - 14: verifyElementText(findTestObject("Page_Confirmation/text_ConfirmFacility"), "Hongkong CURA Healthcare Center")
+2025-08-27 14:05:38.577 DEBUG testcase.CURA1                           - 15: closeBrowser()
+2025-08-27 14:05:39.799 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/CURA1
+2025-08-27 14:05:39.833 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-27 14:05:39.833 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/login_cura_1
+2025-08-27 14:05:39.921 DEBUG testcase.login_cura_1                    - 1: openBrowser("https://katalon-demo-cura.herokuapp.com/")
+2025-08-27 14:05:39.926 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Firefox' driver
+2025-08-27 14:05:39.935 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2025-08-27 14:05:43.990 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2886fa08-9d22-4f78-82b7-0d5eca93f53a
+2025-08-27 14:05:43.992 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Firefox 142.0
+2025-08-27 14:05:43.994 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-27 14:05:43.994 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-27 14:05:43.994 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-27 14:05:55.059 DEBUG testcase.login_cura_1                    - 2: maximizeWindow()
+2025-08-27 14:05:55.108 DEBUG testcase.login_cura_1                    - 3: click(findTestObject("Page_Home/btn_MakeAppointment"))
+2025-08-27 14:05:55.902 DEBUG testcase.login_cura_1                    - 4: setText(findTestObject("Page_Login/input_Username"), "John Doe")
+2025-08-27 14:05:56.752 DEBUG testcase.login_cura_1                    - 5: setText(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword")
+2025-08-27 14:05:57.388 DEBUG testcase.login_cura_1                    - 6: click(findTestObject("Page_Login/btn_Login"))
+2025-08-27 14:05:58.414 DEBUG testcase.login_cura_1                    - 7: click(findTestObject("Page_Appointment/btn_BookAppointment"))
+2025-08-27 14:05:59.072 DEBUG testcase.login_cura_1                    - 8: verifyElementText(findTestObject("Page_Login/confirmation1"), "Book Appointment")
+2025-08-27 14:05:59.458 DEBUG testcase.login_cura_1                    - 9: closeBrowser()
+2025-08-27 14:06:00.661 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/login_cura_1
+2025-08-27 14:06:00.757 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-27 14:06:00.757 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/auth6
+2025-08-27 14:06:00.757 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/testsuite1",
+  "name": "testsuite1",
+  "reportFolder": "C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113718\\testsuite1\\20250824_113718",
+  "startTime": 1756010247586,
+  "endTime": 1756010360905,
+  "totalPassedTestCases": "9",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "0",
+  "totalTestCases": "9",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

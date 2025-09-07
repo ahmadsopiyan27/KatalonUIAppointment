@@ -1,0 +1,19 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Test1,Firefox 141.0.2,,,08-08-2025 00:53:29,08-08-2025 00:53:57,27.868s,PASSED
+,,,,,,,
+Test Cases/CURA2,Firefox 141.0.2,,,08-08-2025 00:53:30,08-08-2025 00:53:57,27.139s,PASSED
+"DATA BINDING - {""(Default) varia..."":""""}",,,,,,,
+"openBrowser(""https://katalon-demo-cura.herokuapp.com/"")",Firefox 141.0.2,,,08-08-2025 00:53:30,08-08-2025 00:53:38,8.372s,PASSED
+maximizeWindow(),Firefox 141.0.2,,,08-08-2025 00:53:38,08-08-2025 00:53:39,0.057s,PASSED
+"click(findTestObject(""Page_Home/btn_MakeAppointment""))",Firefox 141.0.2,,,08-08-2025 00:53:39,08-08-2025 00:53:40,0.997s,PASSED
+"setText(findTestObject(""Page_Login/input_Username""), ""John Doe"")",Firefox 141.0.2,,,08-08-2025 00:53:40,08-08-2025 00:53:40,0.913s,PASSED
+"setText(findTestObject(""Page_Login/input_Password""), ""ThisIsNotAPassword"")",Firefox 141.0.2,,,08-08-2025 00:53:40,08-08-2025 00:53:41,0.610s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Firefox 141.0.2,,,08-08-2025 00:53:41,08-08-2025 00:53:42,0.939s,PASSED
+"click(findTestObject(""Page_Appointment/select_Facility""))",Firefox 141.0.2,,,08-08-2025 00:53:42,08-08-2025 00:53:52,10.126s,PASSED
+"click(findTestObject(""Page_Appointment/checkbox_Readmission""))",Firefox 141.0.2,,,08-08-2025 00:53:52,08-08-2025 00:53:52,0.365s,PASSED
+"click(findTestObject(""Page_Appointment/radio_Medicaid""))",Firefox 141.0.2,,,08-08-2025 00:53:52,08-08-2025 00:53:53,0.352s,PASSED
+"setText(findTestObject(""Page_Appointment/input_VisitDate""), ""28/08/2025"")",Firefox 141.0.2,,,08-08-2025 00:53:53,08-08-2025 00:53:54,0.858s,PASSED
+"setText(findTestObject(""Page_Appointment/textarea_Comment""), ""test 123"")",Firefox 141.0.2,,,08-08-2025 00:53:54,08-08-2025 00:53:55,0.856s,PASSED
+"click(findTestObject(""Page_Appointment/btn_BookAppointment""))",Firefox 141.0.2,,,08-08-2025 00:53:55,08-08-2025 00:53:55,0.752s,PASSED
+"verifyTextPresent(""Appointment Confirmation"", false)",Firefox 141.0.2,,,08-08-2025 00:53:55,08-08-2025 00:53:56,0.529s,PASSED
+closeBrowser(),Firefox 141.0.2,,,08-08-2025 00:53:56,08-08-2025 00:53:57,0.856s,PASSED

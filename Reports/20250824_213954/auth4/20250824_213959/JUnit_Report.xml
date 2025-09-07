@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="auth4" time="37.205" tests="6" failures="0" errors="0">
+   <testsuite name="auth4" tests="6" failures="0" errors="0" time="37.205" skipped="0" timestamp="2025-08-24T14:40:54.024Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/auth4">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_213954\\auth4\\20250824_213959"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_213954\\auth4\\20250824_213959\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_213954\\auth4\\20250824_213959\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.1.0"/>
+         <property name="browser" value="Edge Chromium 139.0.3405.111"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="dacb2df03ef474352e17564f68ee11b3"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Login_page -1" time="7.463" classname="Test Cases/Login_page -1" status="PASSED">
+         <system-out><![CDATA[24-08-2025T21:40:54 - [TEST_CASE][PASSED] - Test Cases/Login_page -1: Test Cases/Login_page -1
+
+24-08-2025T21:40:54 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:40:55 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:40:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:40:58 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:40:58 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:40:58 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:40:58 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), "standard_user"): Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:00 - [MESSAGE][PASSED] - Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:00 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), "secret_sauce"): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:00 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:00 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:01 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:01 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:01 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:01 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:02 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="5.015" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"standard_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T21:41:02 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T21:41:02 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:02 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:41:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:41:03 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:03 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:41:03 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:41:03 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:05 - [MESSAGE][PASSED] - Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:05 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:06 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:06 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:06 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:06 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:06 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:06 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:07 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.84" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"problem_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T21:41:07 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T21:41:07 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:07 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:41:07 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:41:08 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:08 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:41:08 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:41:08 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'problem_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:10 - [MESSAGE][PASSED] - Keys 'problem_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:10 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:10 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:10 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:11 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:11 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:11 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:11 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:11 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="9.749" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"performance_glitch_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T21:41:12 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T21:41:12 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:12 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:41:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:41:13 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:13 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:41:13 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:41:13 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'performance_glitch_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:15 - [MESSAGE][PASSED] - Keys 'performance_glitch_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:15 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:15 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:15 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:21 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:21 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:21 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:21 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:21 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.717" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"error_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T21:41:21 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T21:41:21 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:21 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:41:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:41:23 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:23 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:41:23 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:41:23 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'error_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:25 - [MESSAGE][PASSED] - Keys 'error_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:25 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:25 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:25 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:25 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:25 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:26 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:26 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:26 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.706" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"visual_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T21:41:26 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T21:41:26 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:26 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T21:41:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T21:41:28 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T21:41:28 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T21:41:28 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T21:41:28 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'visual_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:29 - [MESSAGE][PASSED] - Keys 'visual_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T21:41:29 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:30 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T21:41:30 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:30 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T21:41:30 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:31 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T21:41:31 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T21:41:31 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T21:40:54 - [TEST_SUITE][PASSED] - auth4: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

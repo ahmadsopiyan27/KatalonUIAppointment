@@ -1,0 +1,24 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+auth3,Chrome 139.0.7258.67,,,08-08-2025 11:13:14,08-08-2025 11:13:35,20.242s,PASSED
+,,,,,,,
+Test Cases/CURA2,Chrome 139.0.7258.67,,,08-08-2025 11:13:15,08-08-2025 11:13:34,19.460s,PASSED
+"DATA BINDING - {""(Default) varia..."":""""}",,,,,,,
+options = new org.openqa.selenium.chrome.ChromeOptions(),Chrome 139.0.7258.67,,,08-08-2025 11:13:16,08-08-2025 11:13:16,0.035s,PASSED
+"options.addArguments(""--incognito"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:16,08-08-2025 11:13:16,0.005s,PASSED
+changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options)),Chrome 139.0.7258.67,,,08-08-2025 11:13:16,08-08-2025 11:13:18,1.932s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:18,08-08-2025 11:13:21,3.099s,PASSED
+maximizeWindow(),Chrome 139.0.7258.67,,,08-08-2025 11:13:21,08-08-2025 11:13:21,0.079s,PASSED
+"click(findTestObject(""Page_Home/btn_MakeAppointment""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:21,08-08-2025 11:13:21,0.655s,PASSED
+"sendKeys(findTestObject(""Page_Login/input_Username""), ""John Doe"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:21,08-08-2025 11:13:22,0.127s,PASSED
+"sendKeys(findTestObject(""Page_Login/input_Password""), ""ThisIsNotAPassword"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:22,08-08-2025 11:13:22,0.163s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:22,08-08-2025 11:13:22,0.649s,PASSED
+"waitForElementVisible(findTestObject(""Page_Appointment/select_Facility""), 5)",Chrome 139.0.7258.67,,,08-08-2025 11:13:22,08-08-2025 11:13:23,0.195s,PASSED
+"click(findTestObject(""Page_Appointment/select_Facility""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:23,08-08-2025 11:13:33,10.080s,PASSED
+"click(findTestObject(""Page_Appointment/checkbox_Readmission""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:33,08-08-2025 11:13:33,0.135s,PASSED
+"click(findTestObject(""Page_Appointment/radio_Medicaid""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:33,08-08-2025 11:13:33,0.119s,PASSED
+"setText(findTestObject(""Page_Appointment/input_VisitDate""), ""28/08/2025"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:33,08-08-2025 11:13:33,0.230s,PASSED
+"setText(findTestObject(""Page_Appointment/textarea_Comment""), ""test 123"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:33,08-08-2025 11:13:33,0.169s,PASSED
+"click(findTestObject(""Page_Appointment/btn_BookAppointment""))",Chrome 139.0.7258.67,,,08-08-2025 11:13:33,08-08-2025 11:13:34,0.638s,PASSED
+"verifyTextPresent(""Appointment Confirmation"", false)",Chrome 139.0.7258.67,,,08-08-2025 11:13:34,08-08-2025 11:13:34,0.113s,PASSED
+"verifyElementText(findTestObject(""Page_Confirmation/text_ConfirmFacility""), ""Hongkong CURA Healthcare Center"")",Chrome 139.0.7258.67,,,08-08-2025 11:13:34,08-08-2025 11:13:34,0.062s,PASSED
+closeBrowser(),Chrome 139.0.7258.67,,,08-08-2025 11:13:34,08-08-2025 11:13:34,0.341s,PASSED

@@ -1,0 +1,11 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+auth4,Chrome 139.0.7258.67,,,08-08-2025 10:03:18,08-08-2025 10:03:30,12.081s,PASSED
+,,,,,,,
+Test Cases/Login_page - DDT,Chrome 139.0.7258.67,,,08-08-2025 10:03:18,08-08-2025 10:03:30,11.040s,PASSED
+"openBrowser(""https://www.saucedemo.com/"")",Chrome 139.0.7258.67,,,08-08-2025 10:03:19,08-08-2025 10:03:25,6.011s,PASSED
+maximizeWindow(),Chrome 139.0.7258.67,,,08-08-2025 10:03:25,08-08-2025 10:03:25,0.157s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), ""standard_user"")",Chrome 139.0.7258.67,,,08-08-2025 10:03:25,08-08-2025 10:03:27,1.768s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), ""secret_sauce"")",Chrome 139.0.7258.67,,,08-08-2025 10:03:27,08-08-2025 10:03:28,0.386s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Chrome 139.0.7258.67,,,08-08-2025 10:03:28,08-08-2025 10:03:28,0.493s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Chrome 139.0.7258.67,,,08-08-2025 10:03:28,08-08-2025 10:03:28,0.437s,PASSED
+closeBrowser(),Chrome 139.0.7258.67,,,08-08-2025 10:03:28,08-08-2025 10:03:30,1.094s,PASSED

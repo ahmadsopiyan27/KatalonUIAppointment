@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Test1" time="27.813" tests="1" failures="0" errors="0">
+   <testsuite name="Test1" tests="1" failures="0" errors="0" time="27.813" skipped="0" timestamp="2025-08-07T17:53:29.386Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/Test1">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250808_005325\\Test1\\20250808_005325"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250808_005325\\Test1\\20250808_005325\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250808_005325\\Test1\\20250808_005325\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.0.0"/>
+         <property name="browser" value="Firefox 141.0.2"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="7cbd5e6a-4370-46f6-b74e-cb2aa7790b14"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/CURA2" time="27.139" classname="Test Cases/CURA2" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) varia...":""}]]></property>
+         </properties>
+         <system-out><![CDATA[08-08-2025T00:53:30 - [TEST_CASE][PASSED] - Test Cases/CURA2: Test Cases/CURA2
+
+08-08-2025T00:53:30 - [TEST_STEP][PASSED] - openBrowser("https://katalon-demo-cura.herokuapp.com/"): Browser is opened with url: 'https://katalon-demo-cura.herokuapp.com/'
+
+08-08-2025T00:53:30 - [MESSAGE][INFO] - Starting 'Firefox' driver
+
+08-08-2025T00:53:31 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+08-08-2025T00:53:38 - [MESSAGE][PASSED] - Browser is opened with url: 'https://katalon-demo-cura.herokuapp.com/'
+
+08-08-2025T00:53:38 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+08-08-2025T00:53:39 - [MESSAGE][PASSED] - Current window maximized
+
+08-08-2025T00:53:39 - [TEST_STEP][PASSED] - click(findTestObject("Page_Home/btn_MakeAppointment")): Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+08-08-2025T00:53:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+08-08-2025T00:53:40 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/input_Username"), "John Doe"): Text 'John Doe' is set on object 'Object Repository/Page_Login/input_Username'
+
+08-08-2025T00:53:40 - [MESSAGE][PASSED] - Text 'John Doe' is set on object 'Object Repository/Page_Login/input_Username'
+
+08-08-2025T00:53:40 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword"): Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/input_Password'
+
+08-08-2025T00:53:41 - [MESSAGE][PASSED] - Text 'ThisIsNotAPassword' is set on object 'Object Repository/Page_Login/input_Password'
+
+08-08-2025T00:53:41 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+08-08-2025T00:53:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+08-08-2025T00:53:42 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/select_Facility")): Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+08-08-2025T00:53:52 - [MESSAGE][WARNING] - Waiting for element timed out
+
+08-08-2025T00:53:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+08-08-2025T00:53:52 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/checkbox_Readmission")): Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+08-08-2025T00:53:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+08-08-2025T00:53:52 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/radio_Medicaid")): Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+08-08-2025T00:53:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+08-08-2025T00:53:53 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025"): Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+08-08-2025T00:53:54 - [MESSAGE][PASSED] - Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+08-08-2025T00:53:54 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123"): Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+08-08-2025T00:53:55 - [MESSAGE][PASSED] - Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+08-08-2025T00:53:55 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/btn_BookAppointment")): Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+08-08-2025T00:53:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+08-08-2025T00:53:55 - [TEST_STEP][PASSED] - verifyTextPresent("Appointment Confirmation", false): Text 'Appointment Confirmation' is present on page 
+
+08-08-2025T00:53:56 - [MESSAGE][PASSED] - Text 'Appointment Confirmation' is present on page 
+
+08-08-2025T00:53:56 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+08-08-2025T00:53:57 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[08-08-2025T00:53:29 - [TEST_SUITE][PASSED] - Test1: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

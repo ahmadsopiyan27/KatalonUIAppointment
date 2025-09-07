@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="testsuite1" time="110.945" tests="9" failures="0" errors="0">
+   <testsuite name="auth2" tests="1" failures="0" errors="0" time="19.87" skipped="0" timestamp="2025-08-24T04:39:49.745Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/auth2">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth2\\20250824_113938"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth2\\20250824_113938\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth2\\20250824_113938\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.1.0"/>
+         <property name="browser" value="Chrome 139.0.7258.128"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="123f570becd9b9948b89fe0ae0d39dca"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/CURA3" time="19.27" classname="Test Cases/CURA3" status="PASSED">
+         <system-out><![CDATA[24-08-2025T11:39:50 - [TEST_CASE][PASSED] - Test Cases/CURA3: Test Cases/CURA3
+
+24-08-2025T11:39:50 - [TEST_STEP][PASSED] - options = new org.openqa.selenium.chrome.ChromeOptions(): null
+
+24-08-2025T11:39:50 - [TEST_STEP][PASSED] - options.addArguments("--incognito"): null
+
+24-08-2025T11:39:50 - [TEST_STEP][PASSED] - changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options)): null
+
+24-08-2025T11:39:52 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:39:55 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:39:55 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:39:56 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:39:56 - [TEST_STEP][PASSED] - click(findTestObject("Page_Home/btn_MakeAppointment")): Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:39:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:39:56 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Username"), "John Doe"): Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:39:56 - [MESSAGE][PASSED] - Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:39:56 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword"): Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:39:57 - [MESSAGE][PASSED] - Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:39:57 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:39:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:39:57 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Page_Appointment/select_Facility"), 5): Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:39:57 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:39:57 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/select_Facility")): Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:40:07 - [MESSAGE][WARNING] - Waiting for element timed out
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/checkbox_Readmission")): Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/radio_Medicaid")): Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025"): Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123"): Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/btn_BookAppointment")): Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:40:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:40:08 - [TEST_STEP][PASSED] - verifyTextPresent("Appointment Confirmation", false): Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:40:09 - [MESSAGE][PASSED] - Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:40:09 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Page_Confirmation/text_ConfirmFacility"), "Hongkong CURA Healthcare Center"): Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:40:09 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:40:09 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:40:09 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T11:39:49 - [TEST_SUITE][PASSED] - auth2: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+   <testsuite name="auth3" tests="1" failures="0" errors="0" time="19.287" skipped="0" timestamp="2025-08-24T04:40:13.415Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/auth3">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth3\\20250824_113940"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth3\\20250824_113940\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth3\\20250824_113940\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.1.0"/>
+         <property name="browser" value="Chrome 139.0.7258.128"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="2afb248766af349c6c6987a022d55f52"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/CURA2" time="18.719" classname="Test Cases/CURA2" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) varia...":""}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:40:13 - [TEST_CASE][PASSED] - Test Cases/CURA2: Test Cases/CURA2
+
+24-08-2025T11:40:14 - [TEST_STEP][PASSED] - options = new org.openqa.selenium.chrome.ChromeOptions(): null
+
+24-08-2025T11:40:14 - [TEST_STEP][PASSED] - options.addArguments("--incognito"): null
+
+24-08-2025T11:40:14 - [TEST_STEP][PASSED] - changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options)): null
+
+24-08-2025T11:40:16 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:40:19 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:40:19 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:40:19 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:40:19 - [TEST_STEP][PASSED] - click(findTestObject("Page_Home/btn_MakeAppointment")): Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:40:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:40:20 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Username"), "John Doe"): Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:40:20 - [MESSAGE][PASSED] - Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:40:20 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword"): Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:40:20 - [MESSAGE][PASSED] - Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:40:20 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:40:21 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:40:21 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Page_Appointment/select_Facility"), 5): Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:40:21 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:40:21 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/select_Facility")): Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:40:31 - [MESSAGE][WARNING] - Waiting for element timed out
+
+24-08-2025T11:40:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:40:31 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/checkbox_Readmission")): Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:40:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:40:31 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/radio_Medicaid")): Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:40:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:40:31 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025"): Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:40:31 - [MESSAGE][PASSED] - Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:40:31 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123"): Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:40:31 - [MESSAGE][PASSED] - Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:40:31 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/btn_BookAppointment")): Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:40:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:40:32 - [TEST_STEP][PASSED] - verifyTextPresent("Appointment Confirmation", false): Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:40:32 - [MESSAGE][PASSED] - Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:40:32 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Page_Confirmation/text_ConfirmFacility"), "Hongkong CURA Healthcare Center"): Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:40:32 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:40:32 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:40:32 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T11:40:13 - [TEST_SUITE][PASSED] - auth3: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+   <testsuite name="auth4" tests="6" failures="0" errors="0" time="37.093" skipped="0" timestamp="2025-08-24T04:40:36.476Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/auth4">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth4\\20250824_113942"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth4\\20250824_113942\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth4\\20250824_113942\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.1.0"/>
+         <property name="browser" value="Edge Chromium 139.0.3405.111"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="a3c1c6921c4a40fc19bbfd70103a1126"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Login_page -1" time="6.938" classname="Test Cases/Login_page -1" status="PASSED">
+         <system-out><![CDATA[24-08-2025T11:40:37 - [TEST_CASE][PASSED] - Test Cases/Login_page -1: Test Cases/Login_page -1
+
+24-08-2025T11:40:37 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:37 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:40:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:40:40 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:40 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:40:40 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:40:40 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), "standard_user"): Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:42 - [MESSAGE][PASSED] - Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:42 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), "secret_sauce"): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:42 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:42 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:43 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:43 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:43 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:43 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:40:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.99" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"standard_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:40:44 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T11:40:44 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:44 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:40:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:40:45 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:45 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:40:45 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:40:45 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:47 - [MESSAGE][PASSED] - Keys 'standard_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:47 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:47 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:47 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:48 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:48 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:48 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:48 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:40:49 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="5.03" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"problem_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:40:49 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T11:40:49 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:49 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:40:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:40:50 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:50 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:40:50 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:40:50 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'problem_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:52 - [MESSAGE][PASSED] - Keys 'problem_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:52 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:53 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:53 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:53 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:40:53 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:53 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:40:53 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:40:54 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="9.809" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"performance_glitch_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:40:54 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T11:40:54 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:54 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:40:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:40:55 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:40:55 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:40:55 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:40:55 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'performance_glitch_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:57 - [MESSAGE][PASSED] - Keys 'performance_glitch_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:40:57 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:57 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:40:57 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:03 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:03 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:03 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:03 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:41:03 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.735" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"error_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:41:03 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T11:41:03 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:41:03 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:41:03 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:41:05 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:41:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:41:05 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:41:05 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'error_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:41:07 - [MESSAGE][PASSED] - Keys 'error_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:41:07 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:41:07 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:41:07 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:08 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:08 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:08 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:08 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:41:08 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Login_page_ddt" time="4.878" classname="Test Cases/Login_page_ddt" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"password":"secret_sauce","username":"visual_user"}]]></property>
+         </properties>
+         <system-out><![CDATA[24-08-2025T11:41:08 - [TEST_CASE][PASSED] - Test Cases/Login_page_ddt: Test Cases/Login_page_ddt
+
+24-08-2025T11:41:08 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:41:08 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+24-08-2025T11:41:08 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T11:41:10 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+24-08-2025T11:41:10 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:41:10 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:41:10 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/username"), username): Keys 'visual_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:41:12 - [MESSAGE][PASSED] - Keys 'visual_user' sent to object: 'Object Repository/saucelabs/username'
+
+24-08-2025T11:41:12 - [TEST_STEP][PASSED] - sendKeys(findTestObject("saucelabs/input_password"), password): Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:41:12 - [MESSAGE][PASSED] - Keys 'secret_sauce' sent to object: 'Object Repository/saucelabs/input_password'
+
+24-08-2025T11:41:12 - [TEST_STEP][PASSED] - click(findTestObject("saucelabs/buttong-login")): Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:12 - [MESSAGE][PASSED] - Object: 'Object Repository/saucelabs/buttong-login' is clicked on
+
+24-08-2025T11:41:12 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart")): Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:13 - [MESSAGE][PASSED] - Object 'Object Repository/saucelab2/Page_Swag Labs/add_to_cart' is visible
+
+24-08-2025T11:41:13 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:41:13 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T11:40:36 - [TEST_SUITE][PASSED] - auth4: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+   <testsuite name="auth5" tests="1" failures="0" errors="0" time="19.324" skipped="0" timestamp="2025-08-24T04:41:17.499Z" hostname="LENOVO - DESKTOP-7GPMESB" id="Test Suites/auth5">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth5\\20250824_113944"/>
+         <property name="logFiles" value="C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth5\\20250824_113944\\console0.log, C:\\Users\\LENOVO\\Downloads\\CreateAppointment_Katalon\\Reports\\20250824_113937\\auth5\\20250824_113944\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="LENOVO - DESKTOP-7GPMESB"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.1.0"/>
+         <property name="browser" value="Chrome 139.0.7258.128"/>
+         <property name="userFullName" value="ahmad sopiyan"/>
+         <property name="hostAddress" value="192.168.1.4"/>
+         <property name="sessionId" value="2e714cfaa5f510543484e8764997bb03"/>
+         <property name="projectName" value="CreateAppointment_Katalon"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/CURA3" time="18.775" classname="Test Cases/CURA3" status="PASSED">
+         <system-out><![CDATA[24-08-2025T11:41:18 - [TEST_CASE][PASSED] - Test Cases/CURA3: Test Cases/CURA3
+
+24-08-2025T11:41:18 - [TEST_STEP][PASSED] - options = new org.openqa.selenium.chrome.ChromeOptions(): null
+
+24-08-2025T11:41:18 - [TEST_STEP][PASSED] - options.addArguments("--incognito"): null
+
+24-08-2025T11:41:18 - [TEST_STEP][PASSED] - changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options)): null
+
+24-08-2025T11:41:20 - [TEST_STEP][PASSED] - navigateToUrl("https://katalon-demo-cura.herokuapp.com/"): Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:41:23 - [MESSAGE][PASSED] - Navigate to 'https://katalon-demo-cura.herokuapp.com/' successfully
+
+24-08-2025T11:41:23 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T11:41:23 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T11:41:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_Home/btn_MakeAppointment")): Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:41:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Home/btn_MakeAppointment' is clicked on
+
+24-08-2025T11:41:24 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Username"), "John Doe"): Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:41:24 - [MESSAGE][PASSED] - Keys 'John Doe' sent to object: 'Object Repository/Page_Login/input_Username'
+
+24-08-2025T11:41:24 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword"): Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:41:24 - [MESSAGE][PASSED] - Keys 'ThisIsNotAPassword' sent to object: 'Object Repository/Page_Login/input_Password'
+
+24-08-2025T11:41:24 - [TEST_STEP][PASSED] - click(findTestObject("Page_Login/btn_Login")): Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:41:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_Login' is clicked on
+
+24-08-2025T11:41:24 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("Page_Appointment/select_Facility"), 5): Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:41:25 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Appointment/select_Facility' is visible
+
+24-08-2025T11:41:25 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/select_Facility")): Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:41:35 - [MESSAGE][WARNING] - Waiting for element timed out
+
+24-08-2025T11:41:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/select_Facility' is clicked on
+
+24-08-2025T11:41:35 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/checkbox_Readmission")): Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:41:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/checkbox_Readmission' is clicked on
+
+24-08-2025T11:41:35 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/radio_Medicaid")): Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:41:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/radio_Medicaid' is clicked on
+
+24-08-2025T11:41:35 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025"): Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:41:35 - [MESSAGE][PASSED] - Text '28/08/2025' is set on object 'Object Repository/Page_Appointment/input_VisitDate'
+
+24-08-2025T11:41:35 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123"): Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:41:35 - [MESSAGE][PASSED] - Text 'test 123' is set on object 'Object Repository/Page_Appointment/textarea_Comment'
+
+24-08-2025T11:41:35 - [TEST_STEP][PASSED] - click(findTestObject("Page_Appointment/btn_BookAppointment")): Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:41:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Appointment/btn_BookAppointment' is clicked on
+
+24-08-2025T11:41:36 - [TEST_STEP][PASSED] - verifyTextPresent("Appointment Confirmation", false): Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:41:36 - [MESSAGE][PASSED] - Text 'Appointment Confirmation' is present on page 
+
+24-08-2025T11:41:36 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Page_Confirmation/text_ConfirmFacility"), "Hongkong CURA Healthcare Center"): Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:41:36 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Confirmation/text_ConfirmFacility' are matched.
+
+24-08-2025T11:41:36 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+24-08-2025T11:41:36 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T11:41:17 - [TEST_SUITE][PASSED] - auth5: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

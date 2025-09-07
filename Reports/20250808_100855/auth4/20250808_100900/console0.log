@@ -1,0 +1,29 @@
+2025-08-08 10:10:11.232 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/auth4
+2025-08-08 10:10:11.409 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = ahmad sopiyan
+2025-08-08 10:10:11.413 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = CreateAppointment_Katalon
+2025-08-08 10:10:11.424 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO - DESKTOP-7GPMESB
+2025-08-08 10:10:11.426 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-08-08 10:10:11.427 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.4
+2025-08-08 10:10:11.429 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.0.0
+2025-08-08 10:10:12.407 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-08 10:10:12.407 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_page - DDT
+2025-08-08 10:10:13.230 DEBUG testcase.Login_page - DDT                - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-08 10:10:13.682 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Edge Chromium' driver
+2025-08-08 10:10:13.857 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 08, 2025 10:10:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 138, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 138
+2025-08-08 10:10:18.675 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b9c69d8f20c9fd8188a7448ff5fb1f03
+2025-08-08 10:10:18.677 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Edge Chromium 138.0.3351.121
+2025-08-08 10:10:18.679 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-08 10:10:18.680 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-08 10:10:18.704 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-08 10:10:19.603 DEBUG testcase.Login_page - DDT                - 2: maximizeWindow()
+2025-08-08 10:10:19.939 DEBUG testcase.Login_page - DDT                - 3: sendKeys(findTestObject("saucelabs/username"), "standard_user")
+2025-08-08 10:10:21.569 DEBUG testcase.Login_page - DDT                - 4: sendKeys(findTestObject("saucelabs/input_password"), "secret_sauce")
+2025-08-08 10:10:22.021 DEBUG testcase.Login_page - DDT                - 5: click(findTestObject("saucelabs/buttong-login"))
+2025-08-08 10:10:22.541 DEBUG testcase.Login_page - DDT                - 6: verifyElementVisible(findTestObject("saucelab2/Page_Swag Labs/add_to_cart"))
+2025-08-08 10:10:23.008 DEBUG testcase.Login_page - DDT                - 7: closeBrowser()
+2025-08-08 10:10:23.811 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Login_page - DDT
+2025-08-08 10:10:23.922 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-08 10:10:23.922 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/auth4
+2025-08-08 10:10:23.922 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,6 @@
+{"testCaseName":"Test Cases/Login_page -1","testCaseId":"Test Cases/Login_page -1","iterationVariableName":""}
+{"testCaseName":"Test Cases/Login_page_ddt","testCaseId":"Test Cases/Login_page_ddt","iterationVariableName":"","bindedValues":{"password":"\u0027secret_sauce\u0027","username":"\u0027standard_user\u0027"}}
+{"testCaseName":"Test Cases/Login_page_ddt","testCaseId":"Test Cases/Login_page_ddt","iterationVariableName":"","bindedValues":{"password":"\u0027secret_sauce\u0027","username":"\u0027problem_user\u0027"}}
+{"testCaseName":"Test Cases/Login_page_ddt","testCaseId":"Test Cases/Login_page_ddt","iterationVariableName":"","bindedValues":{"password":"\u0027secret_sauce\u0027","username":"\u0027performance_glitch_user\u0027"}}
+{"testCaseName":"Test Cases/Login_page_ddt","testCaseId":"Test Cases/Login_page_ddt","iterationVariableName":"","bindedValues":{"password":"\u0027secret_sauce\u0027","username":"\u0027error_user\u0027"}}
+{"testCaseName":"Test Cases/Login_page_ddt","testCaseId":"Test Cases/Login_page_ddt","iterationVariableName":"","bindedValues":{"password":"\u0027secret_sauce\u0027","username":"\u0027visual_user\u0027"}}

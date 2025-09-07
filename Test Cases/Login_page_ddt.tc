@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login_page_ddt</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e59b6ff6-34f1-4ba1-8d1d-93c179404d9c</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>cf38976b-6ea2-4b3a-b0cb-deffbf13ca10</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/login_data</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>cf38976b-6ea2-4b3a-b0cb-deffbf13ca10</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>username</value>
+      <variableId>14357ccf-416d-42a9-8d33-0f0cafd208da</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>cf38976b-6ea2-4b3a-b0cb-deffbf13ca10</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>7ca74cfe-cde5-4d0b-a4ee-86dc7f2fb8fb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'standard_user'</defaultValue>
+      <description></description>
+      <id>14357ccf-416d-42a9-8d33-0f0cafd208da</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'secret_sauce'</defaultValue>
+      <description></description>
+      <id>7ca74cfe-cde5-4d0b-a4ee-86dc7f2fb8fb</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

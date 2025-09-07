@@ -1,0 +1,23 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+auth5,Chrome 139.0.7258.128,,,24-08-2025 11:31:26,24-08-2025 11:31:47,20.713s,PASSED
+,,,,,,,
+Test Cases/CURA3,Chrome 139.0.7258.128,,,24-08-2025 11:31:26,24-08-2025 11:31:47,20.089s,PASSED
+options = new org.openqa.selenium.chrome.ChromeOptions(),Chrome 139.0.7258.128,,,24-08-2025 11:31:27,24-08-2025 11:31:27,0.044s,PASSED
+"options.addArguments(""--incognito"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:27,24-08-2025 11:31:27,0.005s,PASSED
+changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options)),Chrome 139.0.7258.128,,,24-08-2025 11:31:27,24-08-2025 11:31:29,2.121s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:29,24-08-2025 11:31:32,3.021s,PASSED
+maximizeWindow(),Chrome 139.0.7258.128,,,24-08-2025 11:31:32,24-08-2025 11:31:32,0.067s,PASSED
+"click(findTestObject(""Page_Home/btn_MakeAppointment""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:32,24-08-2025 11:31:33,0.646s,PASSED
+"sendKeys(findTestObject(""Page_Login/input_Username""), ""John Doe"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:33,24-08-2025 11:31:33,0.158s,PASSED
+"sendKeys(findTestObject(""Page_Login/input_Password""), ""ThisIsNotAPassword"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:33,24-08-2025 11:31:33,0.143s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:33,24-08-2025 11:31:33,0.129s,PASSED
+"waitForElementVisible(findTestObject(""Page_Appointment/select_Facility""), 5)",Chrome 139.0.7258.128,,,24-08-2025 11:31:33,24-08-2025 11:31:34,1.155s,PASSED
+"click(findTestObject(""Page_Appointment/select_Facility""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:34,24-08-2025 11:31:45,10.072s,PASSED
+"click(findTestObject(""Page_Appointment/checkbox_Readmission""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:45,0.145s,PASSED
+"click(findTestObject(""Page_Appointment/radio_Medicaid""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:45,0.116s,PASSED
+"setText(findTestObject(""Page_Appointment/input_VisitDate""), ""28/08/2025"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:45,0.252s,PASSED
+"setText(findTestObject(""Page_Appointment/textarea_Comment""), ""test 123"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:45,0.132s,PASSED
+"click(findTestObject(""Page_Appointment/btn_BookAppointment""))",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:45,0.133s,PASSED
+"verifyTextPresent(""Appointment Confirmation"", false)",Chrome 139.0.7258.128,,,24-08-2025 11:31:45,24-08-2025 11:31:46,0.840s,PASSED
+"verifyElementText(findTestObject(""Page_Confirmation/text_ConfirmFacility""), ""Hongkong CURA Healthcare Center"")",Chrome 139.0.7258.128,,,24-08-2025 11:31:46,24-08-2025 11:31:46,0.093s,PASSED
+closeBrowser(),Chrome 139.0.7258.128,,,24-08-2025 11:31:46,24-08-2025 11:31:47,0.323s,PASSED

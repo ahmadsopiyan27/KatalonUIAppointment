@@ -1,0 +1,36 @@
+2025-08-08 00:53:29.284 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Test1
+2025-08-08 00:53:29.408 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = ahmad sopiyan
+2025-08-08 00:53:29.410 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = CreateAppointment_Katalon
+2025-08-08 00:53:29.411 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO - DESKTOP-7GPMESB
+2025-08-08 00:53:29.413 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-08-08 00:53:29.413 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.4
+2025-08-08 00:53:29.414 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.0.0
+2025-08-08 00:53:30.059 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-08 00:53:30.060 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/CURA2
+2025-08-08 00:53:30.149 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) variable = 
+2025-08-08 00:53:30.602 DEBUG testcase.CURA2                           - 1: openBrowser("https://katalon-demo-cura.herokuapp.com/")
+2025-08-08 00:53:30.968 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Firefox' driver
+2025-08-08 00:53:31.132 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2025-08-08 00:53:36.132 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7cbd5e6a-4370-46f6-b74e-cb2aa7790b14
+2025-08-08 00:53:36.134 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Firefox 141.0.2
+2025-08-08 00:53:36.136 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-08 00:53:36.137 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-08 00:53:36.156 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-08 00:53:38.973 DEBUG testcase.CURA2                           - 2: maximizeWindow()
+2025-08-08 00:53:39.032 DEBUG testcase.CURA2                           - 3: click(findTestObject("Page_Home/btn_MakeAppointment"))
+2025-08-08 00:53:40.030 DEBUG testcase.CURA2                           - 4: setText(findTestObject("Page_Login/input_Username"), "John Doe")
+2025-08-08 00:53:40.942 DEBUG testcase.CURA2                           - 5: setText(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword")
+2025-08-08 00:53:41.552 DEBUG testcase.CURA2                           - 6: click(findTestObject("Page_Login/btn_Login"))
+2025-08-08 00:53:42.492 DEBUG testcase.CURA2                           - 7: click(findTestObject("Page_Appointment/select_Facility"))
+2025-08-08 00:53:52.532 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-08-08 00:53:52.617 DEBUG testcase.CURA2                           - 8: click(findTestObject("Page_Appointment/checkbox_Readmission"))
+2025-08-08 00:53:52.984 DEBUG testcase.CURA2                           - 9: click(findTestObject("Page_Appointment/radio_Medicaid"))
+2025-08-08 00:53:53.336 DEBUG testcase.CURA2                           - 10: setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025")
+2025-08-08 00:53:54.196 DEBUG testcase.CURA2                           - 11: setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123")
+2025-08-08 00:53:55.053 DEBUG testcase.CURA2                           - 12: click(findTestObject("Page_Appointment/btn_BookAppointment"))
+2025-08-08 00:53:55.808 DEBUG testcase.CURA2                           - 13: verifyTextPresent("Appointment Confirmation", false)
+2025-08-08 00:53:56.339 DEBUG testcase.CURA2                           - 14: closeBrowser()
+2025-08-08 00:53:57.199 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/CURA2
+2025-08-08 00:53:57.254 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-08 00:53:57.254 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Test1
+2025-08-08 00:53:57.254 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

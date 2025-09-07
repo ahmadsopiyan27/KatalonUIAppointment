@@ -1,0 +1,40 @@
+2025-08-25 19:59:38.800 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/auth3
+2025-08-25 19:59:38.931 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = ahmad sopiyan
+2025-08-25 19:59:38.932 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = CreateAppointment_Katalon
+2025-08-25 19:59:38.933 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = LENOVO - DESKTOP-7GPMESB
+2025-08-25 19:59:38.935 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-08-25 19:59:38.936 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.4
+2025-08-25 19:59:38.938 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.1.0
+2025-08-25 19:59:39.531 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-25 19:59:39.532 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/CURA2
+2025-08-25 19:59:39.616 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) variable = 
+2025-08-25 19:59:40.074 DEBUG testcase.CURA2                           - 1: options = new org.openqa.selenium.chrome.ChromeOptions()
+2025-08-25 19:59:40.126 DEBUG testcase.CURA2                           - 2: options.addArguments("--incognito")
+2025-08-25 19:59:40.132 DEBUG testcase.CURA2                           - 3: changeWebDriver(new org.openqa.selenium.chrome.ChromeDriver(options))
+Aug 25, 2025 7:59:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 139
+2025-08-25 19:59:42.346 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = efdac922b2283edc97bfc7435fb0fe95
+2025-08-25 19:59:42.358 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.139
+2025-08-25 19:59:42.359 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-08-25 19:59:42.360 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-25 19:59:42.374 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-25 19:59:42.386 DEBUG testcase.CURA2                           - 4: navigateToUrl("https://katalon-demo-cura.herokuapp.com/")
+2025-08-25 19:59:49.203 DEBUG testcase.CURA2                           - 5: maximizeWindow()
+2025-08-25 19:59:49.306 DEBUG testcase.CURA2                           - 6: click(findTestObject("Page_Home/btn_MakeAppointment"))
+2025-08-25 19:59:50.435 DEBUG testcase.CURA2                           - 7: sendKeys(findTestObject("Page_Login/input_Username"), "John Doe")
+2025-08-25 19:59:50.726 DEBUG testcase.CURA2                           - 8: sendKeys(findTestObject("Page_Login/input_Password"), "ThisIsNotAPassword")
+2025-08-25 19:59:50.942 DEBUG testcase.CURA2                           - 9: click(findTestObject("Page_Login/btn_Login"))
+2025-08-25 19:59:51.883 DEBUG testcase.CURA2                           - 10: click(findTestObject("Page_Appointment/select_Facility"))
+2025-08-25 20:00:01.914 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-08-25 20:00:01.963 DEBUG testcase.CURA2                           - 11: click(findTestObject("Page_Appointment/checkbox_Readmission"))
+2025-08-25 20:00:02.162 DEBUG testcase.CURA2                           - 12: click(findTestObject("Page_Appointment/radio_Medicaid"))
+2025-08-25 20:00:02.370 DEBUG testcase.CURA2                           - 13: setText(findTestObject("Page_Appointment/input_VisitDate"), "28/08/2025")
+2025-08-25 20:00:02.793 DEBUG testcase.CURA2                           - 14: setText(findTestObject("Page_Appointment/textarea_Comment"), "test 123")
+2025-08-25 20:00:03.087 DEBUG testcase.CURA2                           - 15: click(findTestObject("Page_Appointment/btn_BookAppointment"))
+2025-08-25 20:00:03.264 DEBUG testcase.CURA2                           - 16: verifyTextPresent("Appointment Confirmation", false)
+2025-08-25 20:00:04.246 DEBUG testcase.CURA2                           - 17: verifyElementText(findTestObject("Page_Confirmation/text_ConfirmFacility"), "Hongkong CURA Healthcare Center")
+2025-08-25 20:00:04.344 DEBUG testcase.CURA2                           - 18: closeBrowser()
+2025-08-25 20:00:04.684 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/CURA2
+2025-08-25 20:00:04.776 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-25 20:00:04.776 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/auth3
+2025-08-25 20:00:04.776 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

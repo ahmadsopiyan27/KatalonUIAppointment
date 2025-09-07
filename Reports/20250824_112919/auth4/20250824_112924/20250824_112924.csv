@@ -1,0 +1,61 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+auth4,Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:42,24-08-2025 11:31:22,40.343s,PASSED
+,,,,,,,
+Test Cases/Login_page -1,Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:43,24-08-2025 11:30:50,7.541s,PASSED
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:43,24-08-2025 11:30:47,3.730s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:47,24-08-2025 11:30:47,0.104s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), ""standard_user"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:47,24-08-2025 11:30:49,1.755s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), ""secret_sauce"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:49,24-08-2025 11:30:49,0.347s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:49,24-08-2025 11:30:49,0.437s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:49,24-08-2025 11:30:50,0.428s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:50,24-08-2025 11:30:50,0.302s,PASSED
+,,,,,,,
+Test Cases/Login_page_ddt,Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:50,24-08-2025 11:30:57,6.877s,PASSED
+"DATA BINDING - {""password"":""secret_sauce"",""username"":""standard_user""}",,,,,,,
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:51,24-08-2025 11:30:54,2.956s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:54,24-08-2025 11:30:54,0.089s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), username)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:54,24-08-2025 11:30:56,1.645s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), password)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:56,24-08-2025 11:30:56,0.390s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:56,24-08-2025 11:30:56,0.427s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:56,24-08-2025 11:30:57,0.385s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:57,24-08-2025 11:30:57,0.253s,PASSED
+,,,,,,,
+Test Cases/Login_page_ddt,Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:57,24-08-2025 11:31:03,5.803s,PASSED
+"DATA BINDING - {""password"":""secret_sauce"",""username"":""problem_user""}",,,,,,,
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:30:57,24-08-2025 11:31:00,2.726s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:00,24-08-2025 11:31:00,0.079s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), username)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:00,24-08-2025 11:31:02,1.613s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), password)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:02,24-08-2025 11:31:02,0.329s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:02,24-08-2025 11:31:02,0.396s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:02,24-08-2025 11:31:03,0.397s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:03,24-08-2025 11:31:03,0.220s,PASSED
+,,,,,,,
+Test Cases/Login_page_ddt,Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:03,24-08-2025 11:31:13,9.852s,PASSED
+"DATA BINDING - {""password"":""secret_sauce"",""username"":""performance_glitch_user""}",,,,,,,
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:03,24-08-2025 11:31:05,1.550s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:05,24-08-2025 11:31:05,0.091s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), username)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:05,24-08-2025 11:31:06,1.741s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), password)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:06,24-08-2025 11:31:07,0.360s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:07,24-08-2025 11:31:12,5.424s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:12,24-08-2025 11:31:13,0.412s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:13,24-08-2025 11:31:13,0.240s,PASSED
+,,,,,,,
+Test Cases/Login_page_ddt,Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:13,24-08-2025 11:31:18,4.748s,PASSED
+"DATA BINDING - {""password"":""secret_sauce"",""username"":""error_user""}",,,,,,,
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:13,24-08-2025 11:31:14,1.541s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:14,24-08-2025 11:31:14,0.085s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), username)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:14,24-08-2025 11:31:16,1.661s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), password)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:16,24-08-2025 11:31:16,0.341s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:16,24-08-2025 11:31:17,0.454s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:17,24-08-2025 11:31:17,0.390s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:17,24-08-2025 11:31:18,0.252s,PASSED
+,,,,,,,
+Test Cases/Login_page_ddt,Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:18,24-08-2025 11:31:22,4.713s,PASSED
+"DATA BINDING - {""password"":""secret_sauce"",""username"":""visual_user""}",,,,,,,
+"openBrowser(""https://www.saucedemo.com/"")",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:18,24-08-2025 11:31:19,1.510s,PASSED
+maximizeWindow(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:19,24-08-2025 11:31:19,0.080s,PASSED
+"sendKeys(findTestObject(""saucelabs/username""), username)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:19,24-08-2025 11:31:21,1.690s,PASSED
+"sendKeys(findTestObject(""saucelabs/input_password""), password)",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:21,24-08-2025 11:31:21,0.349s,PASSED
+"click(findTestObject(""saucelabs/buttong-login""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:21,24-08-2025 11:31:22,0.466s,PASSED
+"verifyElementVisible(findTestObject(""saucelab2/Page_Swag Labs/add_to_cart""))",Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:22,24-08-2025 11:31:22,0.365s,PASSED
+closeBrowser(),Edge Chromium 139.0.3405.111,,,24-08-2025 11:31:22,24-08-2025 11:31:22,0.241s,PASSED

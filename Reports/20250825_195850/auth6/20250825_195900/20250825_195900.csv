@@ -1,0 +1,31 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+auth6,Firefox 142.0,,,25-08-2025 20:01:25,25-08-2025 20:02:08,43.498s,PASSED
+,,,,,,,
+Test Cases/CURA1,Firefox 142.0,,,25-08-2025 20:01:25,25-08-2025 20:01:56,30.358s,PASSED
+"DATA BINDING - {""(Default) varia..."":""""}",,,,,,,
+"openBrowser(""https://katalon-demo-cura.herokuapp.com/"")",Firefox 142.0,,,25-08-2025 20:01:26,25-08-2025 20:01:36,10.494s,PASSED
+maximizeWindow(),Firefox 142.0,,,25-08-2025 20:01:36,25-08-2025 20:01:36,0.080s,PASSED
+"click(findTestObject(""Page_Home/btn_MakeAppointment""))",Firefox 142.0,,,25-08-2025 20:01:36,25-08-2025 20:01:38,1.260s,PASSED
+"setText(findTestObject(""Page_Login/input_Username""), ""John Doe"")",Firefox 142.0,,,25-08-2025 20:01:38,25-08-2025 20:01:38,0.852s,PASSED
+"setText(findTestObject(""Page_Login/input_Password""), ""ThisIsNotAPassword"")",Firefox 142.0,,,25-08-2025 20:01:38,25-08-2025 20:01:39,0.644s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Firefox 142.0,,,25-08-2025 20:01:39,25-08-2025 20:01:40,1.129s,PASSED
+"click(findTestObject(""Page_Appointment/select_Facility""))",Firefox 142.0,,,25-08-2025 20:01:40,25-08-2025 20:01:50,10.156s,PASSED
+"click(findTestObject(""Page_Appointment/checkbox_Readmission""))",Firefox 142.0,,,25-08-2025 20:01:50,25-08-2025 20:01:51,0.396s,PASSED
+"click(findTestObject(""Page_Appointment/radio_Medicaid""))",Firefox 142.0,,,25-08-2025 20:01:51,25-08-2025 20:01:51,0.419s,PASSED
+"setText(findTestObject(""Page_Appointment/input_VisitDate""), ""28/08/2025"")",Firefox 142.0,,,25-08-2025 20:01:51,25-08-2025 20:01:52,0.899s,PASSED
+"setText(findTestObject(""Page_Appointment/textarea_Comment""), ""test 123"")",Firefox 142.0,,,25-08-2025 20:01:52,25-08-2025 20:01:53,0.837s,PASSED
+"click(findTestObject(""Page_Appointment/btn_BookAppointment""))",Firefox 142.0,,,25-08-2025 20:01:53,25-08-2025 20:01:54,0.790s,PASSED
+"verifyTextPresent(""Appointment Confirmation"", false)",Firefox 142.0,,,25-08-2025 20:01:54,25-08-2025 20:01:54,0.542s,PASSED
+"verifyElementText(findTestObject(""Page_Confirmation/text_ConfirmFacility""), ""Hongkong CURA Healthcare Center"")",Firefox 142.0,,,25-08-2025 20:01:54,25-08-2025 20:01:55,0.277s,PASSED
+closeBrowser(),Firefox 142.0,,,25-08-2025 20:01:55,25-08-2025 20:01:56,1.035s,PASSED
+,,,,,,,
+Test Cases/login_cura_1,Firefox 142.0,,,25-08-2025 20:01:56,25-08-2025 20:02:08,12.470s,PASSED
+"openBrowser(""https://katalon-demo-cura.herokuapp.com/"")",Firefox 142.0,,,25-08-2025 20:01:56,25-08-2025 20:02:03,7.173s,PASSED
+maximizeWindow(),Firefox 142.0,,,25-08-2025 20:02:03,25-08-2025 20:02:03,0.036s,PASSED
+"click(findTestObject(""Page_Home/btn_MakeAppointment""))",Firefox 142.0,,,25-08-2025 20:02:03,25-08-2025 20:02:04,0.753s,PASSED
+"setText(findTestObject(""Page_Login/input_Username""), ""John Doe"")",Firefox 142.0,,,25-08-2025 20:02:04,25-08-2025 20:02:05,0.790s,PASSED
+"setText(findTestObject(""Page_Login/input_Password""), ""ThisIsNotAPassword"")",Firefox 142.0,,,25-08-2025 20:02:05,25-08-2025 20:02:05,0.557s,PASSED
+"click(findTestObject(""Page_Login/btn_Login""))",Firefox 142.0,,,25-08-2025 20:02:05,25-08-2025 20:02:06,0.992s,PASSED
+"click(findTestObject(""Page_Appointment/btn_BookAppointment""))",Firefox 142.0,,,25-08-2025 20:02:06,25-08-2025 20:02:07,0.608s,PASSED
+"verifyElementText(findTestObject(""Page_Login/confirmation1""), ""Book Appointment"")",Firefox 142.0,,,25-08-2025 20:02:07,25-08-2025 20:02:07,0.375s,PASSED
+closeBrowser(),Firefox 142.0,,,25-08-2025 20:02:07,25-08-2025 20:02:08,0.979s,PASSED
